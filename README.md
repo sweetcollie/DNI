@@ -5,7 +5,7 @@
 <p align="center">
   Por favor, lee esto antes de interactuar conmigo.
   <br>
-  <img src="chikosmeshariki6.gif" width="80%">
+  <img src="chikosmeshariki6.gif" width="80">
 </p>
 
 ---
