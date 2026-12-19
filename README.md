@@ -37,7 +37,7 @@ Tampoco asumas que mis bromas representan mis verdaderas opiniones o intenciones
 ## ✦ 𝐈mportante
 
 <p align="center">
-Esta lista representa mis límites personales. Por favor, respétalos (˃̣̣̥ᯅ˂̣̣̥) .
-<br>
-  <img src="chikoflower.gif" width="150">
+  Esta lista representa mis límites personales. Por favor, respétalos (˃̣̣̥ᯅ˂̣̣̥) .
+  <br>
+  <img src="chikoflower.gif" width="200">
 </p>
