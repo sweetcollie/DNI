@@ -20,7 +20,7 @@ Lista DNI: Homófobo, transfóbico, xenófobo, islamófobo, racista (que promuev
 
 Sobre la edad y limites:
 
-Quiero evitar a toda costa gente menor o estupida que escribe mal a proposito con fines de dar ''risa'' o dar ''ternura'' osea Babytalkers, simplemente no me causan gracia y me generan incomodidad, si eres de los que escriben frecuentemente y de manera exagerada ''oziozi'' ''zoi biem plo i tu nuv'' ''BAFTA'' y otras mierdas PORFAVOR te pido con toda amanilidad no te me acerques gracias!!.
+Quiero evitar a toda costa gente menor o estupida que escribe mal a proposito con fines de dar ''risa'' o dar ''ternura'' osea Babytalkers, simplemente no me causan gracia y me generan incomodidad, si eres de los que escriben frecuentemente y de manera exagerada ''oziozi'' ''zoi biem plo i tu nuv'' ''BAFTA'' y otras mierdas PORFAVOR te pido con toda amabilidad no te me acerques gracias!!.
 
 Avertencia sobre mi humor:
 
